@@ -1,0 +1,1 @@
+Welcome to the Time-Extension wiki! The wiki covers updates, details on behaviors, and formatting. With the README covering primitives, documentation about the overall usage and specifics of the extension is included here.
