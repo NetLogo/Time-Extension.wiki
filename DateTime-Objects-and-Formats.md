@@ -1,4 +1,4 @@
-# DateTime Behavioral Details
+# Details on DateTime Behaviors
 ## Day Format Comparisons
 - The day format (MM/dd) is based on the year 2000, which includes a leap day.
 - With the is-between primitive, there are three cases for determining if a LogoTime object is between two "Day" (MM/dd) dates.
